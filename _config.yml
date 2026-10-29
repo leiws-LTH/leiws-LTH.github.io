@@ -17,8 +17,8 @@ url: https://leiws-lth.github.io
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
-  trailing_index: true # Set to false to remove trailing 'index.html' from permalinks
-  trailing_html: true # Set to false to remove trailing '.html' from permalinks
+  trailing_index: false # Set to false to remove trailing 'index.html' from permalinks
+  trailing_html: false # Set to false to remove trailing '.html' from permalinks
 
 # Directory
 source_dir: source
@@ -80,7 +80,9 @@ meta_generator: true
 date_format: YYYY-MM-DD
 time_format: HH:mm:ss
 ## updated_option supports 'mtime', 'date', 'empty'
-updated_option: 'mtime'
+## CI（GitHub Actions checkout）不保留文件 mtime，用 mtime 会导致每次部署全站 updated 都变成部署当天；
+## 改为 empty：需要展示更新时间时在文章 front-matter 手写 updated
+updated_option: 'empty'
 
 # Pagination
 ## Set per_page to 0 to disable pagination
@@ -102,3 +104,21 @@ theme: butterfly
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
   type: ''
+
+# RSS 订阅（hexo-generator-feed）
+feed:
+  enable: true
+  type: atom
+  path: atom.xml
+  limit: 20
+
+# 站点地图（hexo-generator-sitemap），利于搜索引擎收录
+sitemap:
+  path: sitemap.xml
+
+# 本地搜索索引（hexo-generator-searchdb，配合 Butterfly 的 local_search）
+search:
+  path: search/index.xml
+  field: post
+  content: true
+  format: html

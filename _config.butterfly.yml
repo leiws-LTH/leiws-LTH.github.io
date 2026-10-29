@@ -47,17 +47,17 @@ code_blocks:
 # Formal:
 #   icon: link || the description || color
 social:
-  # fab fa-github: https://github.com/xxxxx || Github || '#24292e'
-  # fas fa-envelope: mailto:xxxxxx@gmail.com || Email || '#4a7dbe'
+  fab fa-github: https://github.com/leiws-LTH || GitHub || '#24292e'
+  fas fa-rss: https://leiws-lth.github.io/atom.xml || RSS || '#ff8c1a'
 
 # --------------------------------------
 # Image Settings
 # --------------------------------------
 
-favicon: /img/favicon.png
+favicon: /img/favicon.jpg
 
 avatar:
-  img: /img/butterfly-icon.png
+  img: /img/butterfly-icon.jpg
   effect: false
 
 # Disable all banner images
@@ -112,9 +112,9 @@ error_img:
 
 # A simple 404 page
 error_404:
-  enable: false
-  subtitle: 'Page Not Found'
-  background: /img/error-page.png
+  enable: true
+  subtitle: '页面走丢了'
+  background: /img/error-page.jpg
 
 post_meta:
   # Home Page
@@ -183,7 +183,7 @@ index_layout: 3
 # 3: auto_excerpt (default)
 # false: do not show the article introduction
 index_post_content:
-  method: 3
+  method: 2
   # If you set method to 2 or 3, the length need to config
   length: 500
 
@@ -260,7 +260,7 @@ footer:
   nav:
   owner:
     enable: true
-    since: 2025
+    since: 2026
   # Copyright of theme and framework
   copyright:
     enable: true
@@ -289,11 +289,11 @@ aside:
     button:
       enable: true
       icon: fab fa-github
-      text: Follow Me
-      link: https://github.com/xxxxxx
+      text: 我的 GitHub
+      link: https://github.com/leiws-LTH
   card_announcement:
     enable: true
-    content: This is my Blog
+    content: 路漫漫其修远兮，吾将上下而求索。
   card_recent_post:
     enable: true
     # If set 0 will show all
@@ -475,7 +475,7 @@ math:
 search:
   # Choose: algolia_search / local_search / docsearch
   # leave it empty if you don't need search
-  use:
+  use: local_search
   placeholder:
 
   # Algolia Search
@@ -518,7 +518,7 @@ share:
   # Share.js
   # https://github.com/overtrue/share.js
   sharejs:
-    sites: facebook,x,wechat,weibo,qq
+    sites: weibo,qq,wechat
 
   # AddToAny
   # https://www.addtoany.com/
@@ -914,7 +914,7 @@ clickShowText:
 # https://github.com/francoischalifour/medium-zoom
 # https://fancyapps.com/fancybox/
 # Leave it empty if you don't need lightbox
-lightbox:
+lightbox: fancybox
 
 # --------------------------------------
 # Tag Plugins settings
