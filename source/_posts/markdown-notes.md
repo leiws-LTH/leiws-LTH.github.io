@@ -1,5 +1,6 @@
 ---
 title: 学习笔记：Markdown 写作快速上手
+description: 从标题、列表到代码块和表格，用几个例子熟悉日常写作最常用的 Markdown 语法。
 date: 2026-09-08 17:00:00
 tags:
   - Markdown
